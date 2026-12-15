@@ -60,7 +60,7 @@ Lessons learned:
 Phase 1 (setup) is complete.
 
 Next:
-1. Commit and push the updated `CLAUDE.md` (it changed after the first commit)
+1. ~~Commit and push the updated `CLAUDE.md`~~ done: commit `3d9ae22` "Update progress notes" (practiced status → add → commit → push)
 2. Explore the Citi Bike feeds in the browser (`station_information` vs `station_status`, the join key, the `last_updated` format, number of stations)
 3. Start Phase 2: the first extraction script
 
